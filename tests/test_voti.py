@@ -1,4 +1,3 @@
-which i delete import pytest
 
 from registro import voti
 
